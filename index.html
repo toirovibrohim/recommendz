@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>recommendz</title>
+    <link rel="stylesheet" href="./src/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Desktop screenshot advisor</p>
+          <h1>Capture your screen and get instant recommendations.</h1>
+          <p class="hero__copy">
+            recommendz analyzes brightness, contrast, density, and layout signals from a screenshot,
+            then suggests practical next steps for readability and focus.
+          </p>
+        </div>
+        <div class="hero__actions">
+          <button class="primary-button" data-capture-button>Capture screenshot</button>
+          <p class="status" data-status>Ready to analyze a screenshot.</p>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Screenshot analysis workspace">
+        <div class="panel preview-panel">
+          <div class="panel__header">
+            <div>
+              <p class="eyebrow">Preview</p>
+              <h2>Latest capture</h2>
+            </div>
+            <span class="version" data-version></span>
+          </div>
+          <div class="preview-frame">
+            <div class="empty-preview" data-empty-preview>
+              <span>Nothing captured yet</span>
+              <p>Click the capture button to analyze your current screen.</p>
+            </div>
+            <img data-preview-image alt="Captured screenshot preview" hidden>
+          </div>
+        </div>
+
+        <aside class="panel insights-panel">
+          <div class="panel__header">
+            <div>
+              <p class="eyebrow">Recommendations</p>
+              <h2>What to improve</h2>
+            </div>
+          </div>
+
+          <p class="summary" data-summary>
+            Recommendations will appear after the first screenshot.
+          </p>
+
+          <div class="recommendations" data-recommendations></div>
+
+          <div class="metrics-card">
+            <h3>Capture metrics</h3>
+            <dl class="metrics" data-metrics>
+              <div class="metric">
+                <dt>Status</dt>
+                <dd>Waiting</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="./src/renderer.js"></script>
+  </body>
+</html>
