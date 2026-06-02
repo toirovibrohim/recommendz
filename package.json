@@ -1,0 +1,33 @@
+{
+  "name": "recommendz",
+  "version": "0.1.0",
+  "description": "Desktop screenshot advisor that analyzes captures and recommends improvements.",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "test": "node --test",
+    "package": "electron-packager . recommendz --out=dist --overwrite"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toirovibrohim/recommendz.git"
+  },
+  "keywords": [
+    "desktop",
+    "electron",
+    "screenshot",
+    "recommendations"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/toirovibrohim/recommendz/issues"
+  },
+  "homepage": "https://github.com/toirovibrohim/recommendz#readme",
+  "devDependencies": {
+    "@electron/packager": "^20.0.0",
+    "electron": "^42.3.1"
+  },
+  "type": "module"
+}
